@@ -1,5 +1,5 @@
 """
-Main Training Script - Credit Card Fraud Detection
+Hello Main Training Script - Credit Card Fraud Detection
 Download dataset from: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
 
 Run: python main.py
